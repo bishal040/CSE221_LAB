@@ -161,6 +161,6 @@ if __name__ == "__main__":
 # Base64 encode the sources so they don't break the python script literal
 b64_solutions = {k: base64.b64encode(v.encode('utf-8')).decode('utf-8') for k, v in source_dict.items()}
 
-with open('gf_submit.py', 'w') as f:
+with open('lab_tester.py', 'w') as f:
     f.write(template.replace('{solutions_dict}', repr(b64_solutions)))
 
