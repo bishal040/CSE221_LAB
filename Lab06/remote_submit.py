@@ -18,7 +18,7 @@ GYM_ID = "710626"
 # Replace YOUR_USERNAME and YOUR_REPO with your actual GitHub details.
 # Make sure the branch name is correct (usually 'main' or 'master').
 # This URL should point to the raw folder containing your .java files.
-REPO_RAW_BASE_URL = "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/Lab06"
+REPO_RAW_BASE_URL = "https://raw.githubusercontent.com/bishal040/CSE221_LAB/main/Lab06"
 
 PROBLEMS = [
     ("A", "A.java"),
